@@ -8,7 +8,7 @@
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0e0b10" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#faf7f4" media="(prefers-color-scheme: light)">
-<title>Виноградные дрожжи: хлеб дома и где попробовать в Рио</title>
+<title>Виноградные дрожжи: что это и как испечь хлеб</title>
 <style>
 :root{
   --bg:#0e0b10; --bg2:#15111a; --card:#1b1621; --card2:#241d2b; --line:rgba(255,255,255,.085);
@@ -64,7 +64,7 @@ h2{font-family:var(--serif);font-size:clamp(28px,4.6vw,38px);letter-spacing:-.02
   border-radius:999px;padding:4px 11px;margin-left:6px;vertical-align:middle;font-family:var(--sans)}
 
 /* коротко */
-.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.summary{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 @media (max-width:760px){.summary{grid-template-columns:1fr}}
 .tile{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 18px;box-shadow:var(--shadow)}
 .tile b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
@@ -132,7 +132,6 @@ h2{font-family:var(--serif);font-size:clamp(28px,4.6vw,38px);letter-spacing:-.02
 @media (max-width:520px){.sticker{width:92px;height:92px;border-radius:24px}}
 
 /* места */
-.group{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--faint);margin:26px 0 12px}
 .cards{display:grid;gap:14px}
 .place{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
 .place.top{border-color:color-mix(in srgb,var(--accent) 45%,transparent)}
@@ -143,8 +142,6 @@ h2{font-family:var(--serif);font-size:clamp(28px,4.6vw,38px);letter-spacing:-.02
 .meta{color:var(--muted);font-size:15px}
 .badge{display:inline-block;font-size:12.5px;font-weight:700;border-radius:999px;padding:3px 10px;margin:0 0 10px;letter-spacing:.02em}
 .badge.ok{background:var(--leaf-soft);color:var(--leaf)}
-.badge.q{background:var(--accent-soft);color:var(--accent)}
-.badge.no{background:var(--warn-bg);color:var(--warn)}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 20px;border-radius:16px;
   font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--line);background:var(--card2);color:var(--text)}
@@ -167,9 +164,9 @@ footer a{color:var(--faint)}
 
 <header class="hero">
   <div class="wrap">
-    <div class="eyebrow rise">Домашний хлеб · Рио-де-Жанейро · 30.12.2026</div>
+    <div class="eyebrow rise">Домашний хлеб · Рио-де-Жанейро · 31.12.2026</div>
     <h1 class="rise d1">Виноградные дрожжи</h1>
-    <p class="lead rise d2">Что это такое, как испечь на них хлеб и где в Рио его попробовать.</p>
+    <p class="lead rise d2">Что это такое, что о них говорит наука, как испечь хлеб и где заказать закваску.</p>
   </div>
 </header>
 
@@ -177,9 +174,9 @@ footer a{color:var(--faint)}
   <div class="wrap">
     <a class="chip" href="#kratko">Коротко</a>
     <a class="chip" href="#chto">Что это</a>
+    <a class="chip" href="#nauka">Наука</a>
     <a class="chip" href="#drozhzhi">Сделать дрожжи</a>
     <a class="chip" href="#hleb">Испечь хлеб</a>
-    <a class="chip" href="#rio">Где попробовать</a>
     <a class="chip" href="#zakaz">Где заказать</a>
   </div>
 </nav>
@@ -189,10 +186,6 @@ footer a{color:var(--faint)}
 <section id="kratko" class="rise d2" aria-labelledby="h-kratko">
   <h2 id="h-kratko">Коротко</h2>
   <div class="summary">
-    <div class="tile">
-      <b>Попробовать в Рио</b>
-      <p>Хлеб на виноградной закваске в продаже не нашли. Больше всего шансов в&nbsp;<a href="#sud">Sud, o Pássaro Verde</a>: у&nbsp;шефа есть закваска на изюме. Спросите заранее в&nbsp;WhatsApp.</p>
-    </div>
     <div class="tile">
       <b>Заказать закваску</b>
       <p>Готовой виноградной закваски в бразильских магазинах не нашли. Своя виноградная закваска подтверждена у&nbsp;одной пекарни, <a href="#sg">Saint Georges</a> в&nbsp;Куритибе.</p>
@@ -207,17 +200,32 @@ footer a{color:var(--faint)}
 <section id="chto" aria-labelledby="h-chto">
   <h2 id="h-chto">Что это</h2>
   <ul class="facts">
-    <li><strong>Это дикие дрожжи с кожицы винограда.</strong> Белый налёт на ягодах — это и есть дрожжи.</li>
+    <li><strong>Это дикие дрожжи с кожицы винограда.</strong> Они живут на ягодах вместе с другими микробами.</li>
     <li><strong>Как поднимают хлеб.</strong> Дрожжи едят сахар и выделяют углекислый газ. Клейковина теста держит пузырьки, и хлеб поднимается.</li>
     <li><strong>Дрожжевая вода и закваска.</strong> Виноград с водой и сахаром даёт «дрожжевую воду»: она без муки, её добавляют в&nbsp;опару. Если опару регулярно подкармливать мукой и водой, она станет закваской. В&nbsp;закваске вместе с&nbsp;дрожжами живут молочнокислые бактерии.</li>
     <li><strong>Вкус хлеба.</strong> Мягкий, почти без кислинки, с&nbsp;лёгким фруктовым оттенком. Это отличие от обычной кислой закваски.</li>
-    <li><strong>Без чудес.</strong> King Arthur проверил закваску на винограде: работает так же, как обычная из муки и воды. Быстрее всего бродить начинает закваска на цельнозерновой муке.</li>
   </ul>
   <div class="more">
     <a href="https://www.kingarthurbaking.com/learn/guides/sourdough/faq" target="_blank" rel="noopener">Как работают дрожжи</a>
     <a href="https://www.kingarthurbaking.com/blog/2020/02/24/baking-bread-with-a-yeast-water-starter" target="_blank" rel="noopener">Хлеб на дрожжевой воде</a>
-    <a href="https://www.kingarthurbaking.com/blog/2016/09/24/wild-grape-sourdough-starter" target="_blank" rel="noopener">Опыт с виноградной закваской</a>
     <a href="https://extension.colostate.edu/resource/sourdough-starter-best-practices/" target="_blank" rel="noopener">Закваска и бактерии</a>
+  </div>
+</section>
+
+<section id="nauka" aria-labelledby="h-nauka">
+  <h2 id="h-nauka">Что говорит наука</h2>
+  <ul class="facts">
+    <li><strong>Белый налёт — это воск, а не дрожжи.</strong> Это кристаллы воска: они защищают ягоду от потери воды. Дрожжи живут на кожице рядом с&nbsp;другими микробами.</li>
+    <li><strong>На свежем винограде мало сильных дрожжей.</strong> На целой кожице в&nbsp;основном живут дикие дрожжи, которые слабо сбраживают сахар. Главные винные дрожжи, Saccharomyces cerevisiae, нашли примерно на одной целой ягоде из тысячи и на каждой четвёртой повреждённой. Их приносят пчёлы, осы и плодовые мушки.</li>
+    <li><strong>Изюм бродит лучше винограда.</strong> По исследованию Киотского университета 2025 года, на изюме сильных дрожжей больше, и изюмная вода бродила лучше. Брали изюм без масла и добавок. Изюма нужно много: при 12&nbsp;г на 250&nbsp;мл воды плесень выросла во всех банках, при ≈60&nbsp;г на 250&nbsp;мл её стало заметно меньше. Если виноград не забродил за 4&nbsp;дня, можно попробовать изюм.</li>
+    <li><strong>Лучшая температура — 25–30&nbsp;°C.</strong> При 15–20&nbsp;°C брожение в&nbsp;том же исследовании шло слабо, при 37&nbsp;°C в&nbsp;двух банках из трёх выросла плесень. В&nbsp;жару держите банку в&nbsp;тени, не на солнце.</li>
+    <li><strong>Почему хлеб почти не кислый.</strong> Кислоту в&nbsp;закваске дают молочнокислые бактерии, она же сдерживает плесень. В&nbsp;изюмной воде, по исследованию, работали в&nbsp;основном дрожжи, бактерий было мало.</li>
+  </ul>
+  <div class="more">
+    <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0246693" target="_blank" rel="noopener">Воск на ягодах, PLOS ONE 2021</a>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/10229949/" target="_blank" rel="noopener">Дрожжи на винограде, 1999</a>
+    <a href="https://www.nature.com/articles/s41598-025-23715-3" target="_blank" rel="noopener">Изюмная вода, Scientific Reports 2025</a>
+    <a href="https://extension.colostate.edu/resource/sourdough-starter-best-practices/" target="_blank" rel="noopener">Кислота и плесень в закваске</a>
   </div>
 </section>
 
@@ -231,7 +239,7 @@ footer a{color:var(--faint)}
     <div class="ing"><div class="n">0,5 л</div><div class="l">чистая банка с крышкой</div></div>
   </div>
   <ol class="steps">
-    <li><h3>Подготовьте ягоды</h3><p>Сполосните виноград прохладной водой и не трите: на налёте живут дрожжи. Слегка разомните ягоды и положите в банку.</p></li>
+    <li><h3>Подготовьте ягоды</h3><p>Сполосните виноград прохладной водой и не трите: на кожице живут дрожжи. Слегка разомните ягоды и положите в банку.</p></li>
     <li><h3>Залейте и прикройте</h3><p>Добавьте воду и мёд, перемешайте. Крышку положите неплотно, чтобы выходил газ.</p></li>
     <li><h3>Держите в тепле</h3><p>Нужно 25–28 °C. Перемешивайте утром и вечером. Через сутки ягоды всплывут, вода помутнеет.</p></li>
     <li><h3>Процедите и уберите в холодильник</h3><p>Дрожжи готовы, когда жидкость пенится, в ней много пузырьков и пахнет приятным брожением. В&nbsp;жару это быстрее, в&nbsp;прохладе медленнее.</p></li>
@@ -330,71 +338,6 @@ footer a{color:var(--faint)}
   </div>
 </section>
 
-<section id="rio" aria-labelledby="h-rio">
-  <h2 id="h-rio">Где попробовать в Рио</h2>
-  <p class="sub">Продажу хлеба на виноградной закваске подтвердить не удалось. Кнопка WhatsApp откроет чат с&nbsp;готовым вопросом на португальском, кнопка «Карта» — карточку места в&nbsp;Google.</p>
-
-  <div class="group">Закваска на изюме</div>
-  <div class="cards">
-    <article class="place top" id="sud">
-      <span class="badge q">Уточнить, пекут ли сейчас</span>
-      <h3>Sud, o Pássaro Verde <span class="area">Jardim Botânico</span></h3>
-      <div class="addr">Rua Visconde de Carandaí, 35</div>
-      <p>Шеф Роберта Судбрак вывела закваску Lorenzo из горсти изюма и дала ей имя. Это известно из публикации 2014 года. Пекут ли на Lorenzo сейчас, можно ли попробовать хлеб и взять порцию закваски, нужно спросить.</p>
-      <div class="btns">
-        <a class="btn wa" href="https://wa.me/5521973836725?text=Ol%C3%A1%21%20A%20chef%20Roberta%20Sudbrack%20ainda%20usa%20o%20Lorenzo%2C%20o%20fermento%20natural%20feito%20de%20uvas-passas%3F%20%C3%89%20poss%C3%ADvel%20provar%20ou%20encomendar%20um%20p%C3%A3o%20feito%20com%20ele%3F%20Voc%C3%AAs%20vendem%20uma%20pequena%20por%C3%A7%C3%A3o%20desse%20fermento%3F%20Obrigado%21" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg>WhatsApp</a>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=-22.9657536%2C-43.220306&amp;query_place_id=ChIJdQJhatrVmwAR1u786nfEWQU" target="_blank" rel="noopener">Карта</a>
-      </div>
-    </article>
-  </div>
-
-  <div class="group">Хлеб на обычной натуральной закваске. Можно попросить порцию для дома</div>
-  <div class="cards">
-    <article class="place" id="slow">
-      <span class="badge no">Закваска не виноградная</span>
-      <h3>The Slow Bakery <span class="area">Botafogo</span></h3>
-      <div class="addr">Rua General Polidoro, 25</div>
-      <p>Шесть раз признана лучшим хлебом Рио по версии Veja Rio. Их закваску привезли из Калифорнии. Пекарня делилась ею с клиентами и шефами: в 2020 году основатель насчитал около 700 заведений, которые на ней пекут.</p>
-      <p class="meta">8:00–20:00, в воскресенье 9:00–17:00, в понедельник закрыто.</p>
-      <div class="btns">
-        <a class="btn wa" href="https://wa.me/5521999196726?text=Ol%C3%A1%21%20Voc%C3%AAs%20vendem%20ou%20doam%20uma%20pequena%20por%C3%A7%C3%A3o%20do%20levain%20de%20voc%C3%AAs%20para%20fazer%20p%C3%A3o%20em%20casa%3F%20E%20voc%C3%AAs%20t%C3%AAm%20algum%20p%C3%A3o%20feito%20com%20fermento%20natural%20de%20uvas%20frescas%20ou%20uvas-passas%3F%20Obrigado%21" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg>WhatsApp</a>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=-22.9527396%2C-43.1829308&amp;query_place_id=ChIJPf8rZOF_mQARbfuA749vbDo" target="_blank" rel="noopener">Карта</a>
-      </div>
-    </article>
-
-    <article class="place" id="grau">
-      <span class="badge q">Спросить про виноград</span>
-      <h3>Grâu Artesanal <span class="area">Leblon</span></h3>
-      <div class="addr">Rua Conde de Bernadotte, 26, loja 121</div>
-      <p>Пекут только на натуральной закваске, без промышленных дрожжей. Тесто для sourdough бродит в среднем 30 часов.</p>
-      <p class="meta">Вт–сб 7:30–19:00, в воскресенье 7:30–13:00, в понедельник закрыто.</p>
-      <div class="btns">
-        <a class="btn wa" href="https://wa.me/5521967567750?text=Ol%C3%A1%21%20Voc%C3%AAs%20t%C3%AAm%20algum%20p%C3%A3o%20feito%20com%20fermento%20natural%20de%20uvas%20frescas%20ou%20uvas-passas%3F%20Vendem%20uma%20pequena%20por%C3%A7%C3%A3o%20de%20levain%20para%20fazer%20p%C3%A3o%20em%20casa%3F%20Quanto%20custa%3F%20Obrigado%21" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg>WhatsApp</a>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=-22.980799%2C-43.2229&amp;query_place_id=ChIJfUKqYkDVmwARom4G4eQ5q50" target="_blank" rel="noopener">Карта</a>
-      </div>
-    </article>
-
-    <article class="place" id="primavera">
-      <span class="badge q">Спросить про виноград</span>
-      <h3>Primavera dos Pães <span class="area">Laranjeiras</span></h3>
-      <div class="addr">Rua Ipiranga, 51</div>
-      <p>Органическая пекарня, хлеб на натуральной закваске. Продают на вес, от кусочка до целой буханки. Есть доставка по Zona Sul, Centro и Tijuca.</p>
-      <p class="meta">Вт–пт 9:00–19:00, в субботу 9:00–17:00.</p>
-      <div class="btns">
-        <a class="btn wa" href="https://wa.me/5521992220003?text=Ol%C3%A1%21%20Voc%C3%AAs%20t%C3%AAm%20algum%20p%C3%A3o%20feito%20com%20fermento%20natural%20de%20uvas%20frescas%20ou%20uvas-passas%3F%20Vendem%20uma%20pequena%20por%C3%A7%C3%A3o%20de%20levain%20para%20fazer%20p%C3%A3o%20em%20casa%3F%20Quanto%20custa%3F%20Obrigado%21" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3Z"/></svg>WhatsApp</a>
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=-22.9341074%2C-43.1823819&amp;query_place_id=ChIJ44vhtcV_mQARXYuQfLmoPNs" target="_blank" rel="noopener">Карта</a>
-      </div>
-    </article>
-  </div>
-  <div class="more">
-    <a href="https://guiame.com.br/vida-estilo/gastronomia/faca-seu-fermento" target="_blank" rel="noopener">О закваске Lorenzo</a>
-    <a href="https://vejario.abril.com.br/comer-e-beber/hexa-melhor-pao-slow-bakery/" target="_blank" rel="noopener">The Slow Bakery в 2026</a>
-    <a href="https://vejario.abril.com.br/comer-e-beber/padeiros-artesanais-do-rio-fermentos-naturais-levain/" target="_blank" rel="noopener">Закваски пекарей Рио</a>
-    <a href="https://www.grauartesanal.com.br/contato.html" target="_blank" rel="noopener">Grâu</a>
-    <a href="https://primaveradospaes.com.br/" target="_blank" rel="noopener">Primavera dos Pães</a>
-  </div>
-</section>
-
 <section id="zakaz" aria-labelledby="h-zakaz">
   <h2 id="h-zakaz">Где заказать виноградную закваску</h2>
   <p class="sub">На Amazon.com.br и Mercado Livre нашли только обычную закваску из муки и воды, виноградной нет.</p>
@@ -410,30 +353,11 @@ footer a{color:var(--faint)}
         <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=-25.4280973%2C-49.2348366&amp;query_place_id=ChIJXcSTIbDl3JQRMDXSctgoxhk" target="_blank" rel="noopener">Карта</a>
       </div>
     </article>
-
-    <article class="place" id="hlib">
-      <span class="badge no">Нет в наличии</span>
-      <h3>Hlib Co. Lievito Madre <span class="area">Amazon США</span></h3>
-      <p>Густая закваска в итальянском стиле на органическом винограде, 1,7 унции (≈48 г). Состав: вода, мука, виноград, соль. На 30.12.2026 Amazon пишет, что товара нет и неизвестно, появится ли.</p>
-      <div class="btns">
-        <a class="btn" href="https://www.amazon.com/dp/B0DCVFJSB8" target="_blank" rel="noopener">Открыть на Amazon</a>
-      </div>
-    </article>
-
-    <article class="place" id="pistrinum">
-      <span class="badge no">Только США и Канада</span>
-      <h3>Pistrinum by Tavola Mediterranea <span class="area">Goldbelly</span></h3>
-      <p>Набор свежей закваски Old World. Один из вариантов — на красном винограде и пшённой муке. Goldbelly доставляет только по США и в большую часть Канады, так что в Рио её можно получить только через знакомых. Цену проверить не удалось: сайт не пустил автоматическую проверку.</p>
-      <div class="btns">
-        <a class="btn" href="https://www.goldbelly.com/restaurants/pistrinum-by-tavola-mediterranea/old-world-fresh-sourdough-bread-starter-kit" target="_blank" rel="noopener">Открыть на Goldbelly</a>
-      </div>
-    </article>
   </div>
   <p class="note"><b>Быстрее всего — сделать самим.</b> Дрожжи готовы за 2–4 дня, <a href="#drozhzhi">инструкция выше</a>.</p>
   <div class="more">
     <a href="https://panificadorasaintgeorges.com.br/instrucao-e-forma-de-consumo-para-os-paes-de-fermentacao-natural/" target="_blank" rel="noopener">Закваска Saint Georges</a>
     <a href="https://panificadorasaintgeorges.com.br/segmento/fermentacao-natural/" target="_blank" rel="noopener">Хлеб и часы Saint Georges</a>
-    <a href="https://help.goldbelly.com/en_us/where-does-goldbelly-ship-to-HkveGKYrMe" target="_blank" rel="noopener">Куда доставляет Goldbelly</a>
   </div>
 </section>
 
@@ -441,7 +365,7 @@ footer a{color:var(--faint)}
 
 <footer>
   <div class="wrap">
-    <p>Данные проверены 30.12.2026. Часы работы и наличие могут измениться, уточняйте в WhatsApp.</p>
+    <p>Данные проверены 31.12.2026. Часы работы и наличие могут измениться, уточняйте в WhatsApp.</p>
     <p>Фото котика: Andrzej Otrębski, <a href="https://commons.wikimedia.org/wiki/File:Athina_kot_4_(2013;_cropped_2025).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, лицензия CC BY-SA 3.0, кадрировано.</p>
   </div>
 </footer>
